@@ -9,5 +9,7 @@
 ## Cours html 2
 
 [Slides](https://docs.google.com/presentation/d/1MrgUFbuhDSJvPqFEvbtFmWb6ELrYmDl5KRDlN-1Un8k/edit?usp=sharing)
+
 [Comment mettre son site en ligne](https://docs.google.com/presentation/d/1_yGlePYkx3tn45sPwZ9-kUQjieYe1l8hJ5DaT8GOWGI/edit?usp=sharing)
+
 [Remettre son exercice](http://goo.gl/forms/QU6zAhklEL)
