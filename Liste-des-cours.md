@@ -13,3 +13,9 @@
 [Comment mettre son site en ligne](https://docs.google.com/presentation/d/1_yGlePYkx3tn45sPwZ9-kUQjieYe1l8hJ5DaT8GOWGI/edit?usp=sharing)
 
 [Remettre son exercice](http://goo.gl/forms/QU6zAhklEL)
+
+## Cours html 3
+
+[Slides](https://docs.google.com/presentation/d/1kcoojJtHYecbjGLjowV6HTHbZ4oSejydXnfrC0zYM90/edit?usp=sharing)
+
+[Remettre son exercice](http://goo.gl/forms/81KXxzkByF)
