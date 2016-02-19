@@ -50,3 +50,9 @@ Strucure demandée:
        * ... autres fichiers si nécessaire
 
 [Remettre son exercice](http://goo.gl/forms/81KXxzkByF)
+
+## Cours html 4
+
+[Slides](https://docs.google.com/presentation/d/1i2fhLUkv01M2BuLt1l2tW1W4TDFsAWUFwZEq91ji98I/edit?usp=sharing)
+
+[Remettre son exercice](http://goo.gl/forms/Jhic89H0qy)
