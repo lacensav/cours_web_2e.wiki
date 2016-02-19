@@ -4,6 +4,10 @@
 
 [Slides](https://docs.google.com/presentation/d/1Ss2l4AlbLP3pOHgJIkCUShRtTSmHQoZQBGmlu1jvaFY/edit?usp=sharing)
 
+### Exercice:
+
+En utilisant 2 procédés de création et au moins les balises vue au cours, créez une page sur jsbin.
+
 [Example](http://jsbin.com/xayayid/edit?html,output)
 
 [Remettre son exercice](http://goo.gl/forms/K6TQfDIB1L)
@@ -12,6 +16,11 @@
 
 [Slides](https://docs.google.com/presentation/d/1MrgUFbuhDSJvPqFEvbtFmWb6ELrYmDl5KRDlN-1Un8k/edit?usp=sharing)
 
+### Exercice:
+
+En utilisant 2 procédés de création, modifiez une page wikipedia et créez une page html affichant les 2 images.
+Mettez cette page ainsi que les 2 images en ligne sur votre hébergeur en utilisant filezilla.
+
 [Comment mettre son site en ligne](https://docs.google.com/presentation/d/1_yGlePYkx3tn45sPwZ9-kUQjieYe1l8hJ5DaT8GOWGI/edit?usp=sharing)
 
 [Remettre son exercice](http://goo.gl/forms/QU6zAhklEL)
@@ -19,5 +28,32 @@
 ## Cours html 3
 
 [Slides](https://docs.google.com/presentation/d/1kcoojJtHYecbjGLjowV6HTHbZ4oSejydXnfrC0zYM90/edit?usp=sharing)
+
+### Exercice:
+
+En utilisant 2 procédés de création, créez une page html affichant une recette imaginaire (recette de l'art, do it yourself, cuisine, ...) affichant les 2 images.
+
+Structurer son site avec un dossier page exercice et une page d'acceuil comprenant un lien vers les 3 exercices.
+Mettre la nouvelle structure en ligne avec filezilla.
+
+Strucure demandée:
+
+* mon_site
+   * index.html
+   * ex1
+       * index.html
+   * ex2
+       * index.html
+       * ... autres fichiers si nécessaire
+   * ex3
+       * index.html
+       * ... autres fichiers si nécessaire
+
+
+
+
+
+
+
 
 [Remettre son exercice](http://goo.gl/forms/81KXxzkByF)
