@@ -49,11 +49,4 @@ Strucure demandée:
        * index.html
        * ... autres fichiers si nécessaire
 
-
-
-
-
-
-
-
 [Remettre son exercice](http://goo.gl/forms/81KXxzkByF)
