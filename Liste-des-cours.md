@@ -55,4 +55,10 @@ Strucure demandée:
 
 [Slides](https://docs.google.com/presentation/d/1i2fhLUkv01M2BuLt1l2tW1W4TDFsAWUFwZEq91ji98I/edit?usp=sharing)
 
+### Exercice:
+
+Créer un reportage photo sur google street view ou google map sur le theme de la frontière et de la traduction comme symptomes de nos modèle du monde personnels.
+
+Utilisez au min 4 images. Créez un nouveau dossier sur votre site et ajouter un lien sur votre page d'accueil vers ce dossier. Mettez le ligne. Evidemment.
+
 [Remettre son exercice](http://goo.gl/forms/Jhic89H0qy)
