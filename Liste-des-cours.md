@@ -62,3 +62,11 @@ Créer un reportage photo sur google street view ou google map sur le theme de l
 Utilisez au min 4 images. Créez un nouveau dossier sur votre site et ajouter un lien sur votre page d'accueil vers ce dossier. Mettez le ligne. Evidemment.
 
 [Remettre son exercice](http://goo.gl/forms/Jhic89H0qy)
+
+## Cours css 1
+
+[Slides]()
+
+### Exercice:
+
+[Remettre son exercice](http://goo.gl/forms/ZeXBH9CkYL)
