@@ -33,7 +33,7 @@ Mettez cette page ainsi que les 2 images en ligne sur votre hébergeur en utilis
 
 En utilisant 2 procédés de création, créez une page html affichant une recette imaginaire (recette de l'art, do it yourself, cuisine, ...) affichant les 2 images.
 
-Structurer son site avec un dossier page exercice et une page d'acceuil comprenant un lien vers les 3 exercices.
+Structurer son site avec un dossier page exercice et une page d'accueil comprenant un lien vers les 3 exercices.
 Mettre la nouvelle structure en ligne avec filezilla.
 
 Strucure demandée:
@@ -68,5 +68,7 @@ Utilisez au min 4 images. Créez un nouveau dossier sur votre site et ajouter un
 [Slides]()
 
 ### Exercice:
+
+Dupliquer l'exercice 3 et l'améliorer grace à au css
 
 [Remettre son exercice](http://goo.gl/forms/ZeXBH9CkYL)
