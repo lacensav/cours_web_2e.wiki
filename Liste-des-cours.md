@@ -76,6 +76,12 @@ Dupliquer l'exercice 3 et l'améliorer grace à au css
 
 ### Exercice:
 
-Refaire un tableau d'ablerz en css
+À l’aide d’HTML et CSS, réalisez un tableau de Josef Albers, de votre choix (https://www.google.be/search?q=albers+painting+css&espv=2&biw=1309&bih=707&source=lnms&tbm=isch&sa=X&ei=P7r5VLnLIMjCOaqJgIgP&ved=0CAcQ_AUoAQ).
+
+Vous devez m’envoyer l’URL de votre page, que vous aurez au préalable transférée sur votre hébergeur. Cette page doit contenir:
+
+- Votre tableau de Albers (full HTML/CSS) – ou autre artiste
+- Votre image de base
+- Toute autre chose que vous jugeriez utile
 
 [Remettre son exercice](http://goo.gl/forms/p5NuMsr061)
