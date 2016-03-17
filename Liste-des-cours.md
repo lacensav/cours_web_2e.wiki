@@ -65,10 +65,17 @@ Utilisez au min 4 images. Créez un nouveau dossier sur votre site et ajouter un
 
 ## Cours css 1
 
-[Slides]()
-
 ### Exercice:
 
 Dupliquer l'exercice 3 et l'améliorer grace à au css
 
 [Remettre son exercice](http://goo.gl/forms/ZeXBH9CkYL)
+
+## Cours css 2
+
+
+### Exercice:
+
+Refaire un tableau d'ablerz en css
+
+[Remettre son exercice](http://goo.gl/forms/p5NuMsr061)
