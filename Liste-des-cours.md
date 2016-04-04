@@ -80,8 +80,31 @@ Dupliquer l'exercice 3 et l'améliorer grace à au css
 
 Vous devez m’envoyer l’URL de votre page, que vous aurez au préalable transférée sur votre hébergeur. Cette page doit contenir:
 
-- Votre tableau de Albers (full HTML/CSS) – ou autre artiste
+- Votre tableau de Albers (full HTML/CSS)
 - Votre image de base
 - Toute autre chose que vous jugeriez utile
 
 [Remettre son exercice](http://goo.gl/forms/p5NuMsr061)
+
+## Cours css 3
+
+### Liens
+
+- Les formes géométriques en css - https://css-tricks.com/examples/ShapesOfCSS/
+- Les google fonts - http://www.googwle.com/webfonts
+http://www.w3schools.com/cssref/css_websafe_fonts.asp
+- Les transformations css - http://tympanus.net/codrops/css_reference/transform/
+
+### Exercice:
+
+À l’aide d’HTML et CSS, réalisez un tableau de Guy Cardon, de votre choix (https://www.google.be/search?q=Guy+Cardon&es_sm=119&source=lnms&tbm=isch&sa=X&ei=t4n8VIe6KIXaOLLmgJgL&ved=0CAcQ_AUoAQ&biw=1745&bih=655).
+
+Vous devez m’envoyer l’URL de votre page, que vous aurez au préalable transférée sur votre hébergeur. Cette page doit contenir:
+
+- Votre tableau de Cardon (full HTML/CSS)
+- Des transitions css
+- Des transformations css
+- Votre image de base
+- Toute autre chose que vous jugeriez utile
+
+[Remettre son exercice](http://goo.gl/forms/no0TyyzuTc)
