@@ -108,3 +108,22 @@ Vous devez m’envoyer l’URL de votre page, que vous aurez au préalable trans
 - Toute autre chose que vous jugeriez utile
 
 [Remettre son exercice](http://goo.gl/forms/no0TyyzuTc)
+
+## Cours css 4
+
+Recréer l'exercice de la recette en utilisant la grille de Boostrap
+[getbootstrap.com](https://getbootstrap.com)
+
+Avoir une side bar avec les liens vers les différentes étapes de la recette et un block de contenu. Donc min 2 colonnes.
+
+[Remettre son exercice](http://goo.gl/forms/MJc3PQRyTP)
+
+## Cours Wordpress 1
+
+Installer wordpress sur votre hébergeur (sur un hébergement different de vos exercices mais sur le mm compte email) en suivant les instructions ici https://slides.com/borisrorsvort/cours-10-wordpress/live
+
+Installer un nouveau theme que vous pouvez trouver n'importe ou. (Recherche google 'Free wordpress theme')
+
+[Remettre son exercice](http://goo.gl/forms/3uPxll0auV)
+
+
