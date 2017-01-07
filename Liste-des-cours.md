@@ -10,8 +10,6 @@ En utilisant 2 procédés de création et au moins les balises vue au cours, cr�
 
 [Example](http://jsbin.com/xayayid/edit?html,output)
 
-[Remettre son exercice](http://goo.gl/forms/K6TQfDIB1L)
-
 ## Cours html 2
 
 [Slides](https://docs.google.com/presentation/d/1MrgUFbuhDSJvPqFEvbtFmWb6ELrYmDl5KRDlN-1Un8k/edit?usp=sharing)
@@ -23,7 +21,6 @@ Mettez cette page ainsi que les 2 images en ligne sur votre hébergeur en utilis
 
 [Comment mettre son site en ligne](https://docs.google.com/presentation/d/1_yGlePYkx3tn45sPwZ9-kUQjieYe1l8hJ5DaT8GOWGI/edit?usp=sharing)
 
-[Remettre son exercice](http://goo.gl/forms/QU6zAhklEL)
 
 ## Cours html 3
 
@@ -49,8 +46,6 @@ Strucure demandée:
        * index.html
        * ... autres fichiers si nécessaire
 
-[Remettre son exercice](http://goo.gl/forms/81KXxzkByF)
-
 ## Cours html 4
 
 [Slides](https://docs.google.com/presentation/d/1i2fhLUkv01M2BuLt1l2tW1W4TDFsAWUFwZEq91ji98I/edit?usp=sharing)
@@ -61,15 +56,11 @@ Créer un reportage photo sur google street view ou google map sur le theme de l
 
 Utilisez au min 4 images. Créez un nouveau dossier sur votre site et ajouter un lien sur votre page d'accueil vers ce dossier. Mettez le ligne. Evidemment.
 
-[Remettre son exercice](http://goo.gl/forms/Jhic89H0qy)
-
 ## Cours css 1
 
 ### Exercice:
 
 Dupliquer l'exercice 3 et l'améliorer grace à au css
-
-[Remettre son exercice](http://goo.gl/forms/ZeXBH9CkYL)
 
 ## Cours css 2
 
@@ -107,8 +98,6 @@ Vous devez m’envoyer l’URL de votre page, que vous aurez au préalable trans
 - Votre image de base
 - Toute autre chose que vous jugeriez utile
 
-[Remettre son exercice](http://goo.gl/forms/no0TyyzuTc)
-
 ## Cours css 4
 
 Recréer l'exercice de la recette en utilisant la grille de Boostrap
@@ -116,14 +105,10 @@ Recréer l'exercice de la recette en utilisant la grille de Boostrap
 
 Avoir une side bar avec les liens vers les différentes étapes de la recette et un block de contenu. Donc min 2 colonnes.
 
-[Remettre son exercice](http://goo.gl/forms/MJc3PQRyTP)
-
 ## Cours Wordpress 1
 
 Installer wordpress sur votre hébergeur (sur un hébergement different de vos exercices mais sur le mm compte email) en suivant les instructions ici https://slides.com/borisrorsvort/cours-10-wordpress/live
 
 Installer un nouveau theme que vous pouvez trouver n'importe ou. (Recherche google 'Free wordpress theme')
-
-[Remettre son exercice](http://goo.gl/forms/3uPxll0auV)
 
 
