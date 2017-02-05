@@ -14,6 +14,8 @@ En utilisant 2 procédés de création et au moins les balises vue au cours, cr�
 
 [Slides](https://docs.google.com/presentation/d/1MrgUFbuhDSJvPqFEvbtFmWb6ELrYmDl5KRDlN-1Un8k/edit?usp=sharing)
 
+[Comment mettre son site en ligne avec hostinger](https://docs.google.com/presentation/d/1_yGlePYkx3tn45sPwZ9-kUQjieYe1l8hJ5DaT8GOWGI/edit#slide=id.g100916b452_2_13)
+
 ### Exercice:
 
 En utilisant 2 procédés de création, modifiez une page wikipedia et créez une page html affichant les 2 images.
