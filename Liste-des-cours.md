@@ -13,8 +13,7 @@ En utilisant 2 procédés de création et au moins les balises vue au cours, cr�
 ## Cours html 2
 
 [Slides](https://docs.google.com/presentation/d/1MrgUFbuhDSJvPqFEvbtFmWb6ELrYmDl5KRDlN-1Un8k/edit?usp=sharing)
-
-[Comment mettre son site en ligne avec hostinger](https://docs.google.com/presentation/d/1_yGlePYkx3tn45sPwZ9-kUQjieYe1l8hJ5DaT8GOWGI/edit#slide=id.g100916b452_2_13)
+[Déployer son site](https://github.com/lacensav/cours_web_2e/wiki/Comment-d%C3%A9ployer-son-site)
 
 ### Exercice:
 
