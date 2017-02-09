@@ -6,22 +6,24 @@
 
 ### Exercice:
 
-En utilisant 2 procédés de création et au moins les balises vue au cours, créez une page sur jsbin.
+Créez un CV original avec les balises que vous connaissez et le deployer sur [Bitballoon](https://www.bitballoon.com/).
 
-[Example](http://jsbin.com/xayayid/edit?html,output)
+[Example](http://president-elizabeth-51570.bitballoon.com/)
+
+[Remettre son exercice](https://goo.gl/forms/xl4vmTG0w96paWqm1)
 
 ## Cours html 2
 
 [Slides](https://docs.google.com/presentation/d/1MrgUFbuhDSJvPqFEvbtFmWb6ELrYmDl5KRDlN-1Un8k/edit?usp=sharing)
+
 [Déployer son site](https://github.com/lacensav/cours_web_2e/wiki/Comment-d%C3%A9ployer-son-site)
 
 ### Exercice:
 
-En utilisant 2 procédés de création, modifiez une page wikipedia et créez une page html affichant les 2 images.
-Mettez cette page ainsi que les 2 images en ligne sur votre hébergeur en utilisant filezilla.
+À l'aide de 2 procédés de création et d'images selectionnées (recadrées), traduisez de manière originale la naissance d'un objet de design industriel, un spectacle ou d'un film d'animation.
+Mettre le projet en ligne sur votre hébergeur ftp en utilisant filezilla.
 
-[Comment mettre son site en ligne](https://docs.google.com/presentation/d/1_yGlePYkx3tn45sPwZ9-kUQjieYe1l8hJ5DaT8GOWGI/edit?usp=sharing)
-
+[Comment mettre son site en ligne via FTP](https://docs.google.com/presentation/d/1_yGlePYkx3tn45sPwZ9-kUQjieYe1l8hJ5DaT8GOWGI/edit?usp=sharing)
 
 ## Cours html 3
 
