@@ -25,6 +25,8 @@ Mettre le projet en ligne sur votre hébergeur ftp en utilisant filezilla.
 
 [Comment mettre son site en ligne via FTP](https://docs.google.com/presentation/d/1_yGlePYkx3tn45sPwZ9-kUQjieYe1l8hJ5DaT8GOWGI/edit?usp=sharing)
 
+[Remettre son exercice](https://goo.gl/forms/RiSRft4Ald5GbiLu1)
+
 ## Cours html 3
 
 [Slides](https://docs.google.com/presentation/d/1kcoojJtHYecbjGLjowV6HTHbZ4oSejydXnfrC0zYM90/edit?usp=sharing)
