@@ -6,7 +6,7 @@
 
 ### Exercice:
 
-Créez un CV original avec les balises que vous connaissez et le deployer sur [Bitballoon](https://www.bitballoon.com/).
+Créez un CV original avec les balises que vous connaissez (sans css) et le deployer sur [Bitballoon](https://www.bitballoon.com/).
 
 [Example](http://president-elizabeth-51570.bitballoon.com/)
 
