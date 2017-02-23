@@ -33,14 +33,13 @@ Mettre le projet en ligne sur votre hébergeur ftp en utilisant filezilla.
 
 ### Exercice:
 
-En utilisant 2 procédés de création, créez une page html affichant une recette imaginaire (recette de l'art, do it yourself, cuisine, ...)
-
-Structurer son site avec un dossier page exercice et une page d'accueil comprenant un lien vers les 3 exercices.
-Mettre la nouvelle structure en ligne avec filezilla.
+Créer une page d'accueil avec une navigation comportant les liens vers les différents exercices.
+Structurer son site avec un dossier par exercice et donc une page index.html par dossier.
+Mettre la nouvelle structure en ligne sur votre hébergeur ftp avec filezilla.
 
 Strucure demandée:
 
-* mon_site
+* mon_site (ou public_html chez l'hébergeur)
    * index.html
    * ex1
        * index.html
@@ -57,18 +56,17 @@ Strucure demandée:
 
 ### Exercice:
 
-Créer un reportage photo sur google street view ou google map sur le theme de la frontière et de la traduction comme symptomes de nos modèle du monde personnels.
+Créer un reportage photo sur google street view ou google map sur le theme de la frontière et de la traduction comme symptomes de nos modèles du monde personnels. 
 
-Utilisez au min 4 images. Créez un nouveau dossier sur votre site et ajouter un lien sur votre page d'accueil vers ce dossier. Mettez le ligne. Evidemment.
+Créer au min 2 pages html et 4 images dont au moins une glitchée. Créez un nouveau dossier sur votre site et ajouter un lien sur votre page d'accueil vers ce dossier. Mettez le ligne. Evidemment.
 
 ## Cours css 1
 
 ### Exercice:
 
-Dupliquer l'exercice 3 et l'améliorer grace à au css
+Dupliquer le dossier de l'exercice 2. Y ajouter une feuille de style externe. Améliorer le design grace à au css.
 
 ## Cours css 2
-
 
 ### Exercice:
 
