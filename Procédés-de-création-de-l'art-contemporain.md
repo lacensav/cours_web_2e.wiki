@@ -25,3 +25,4 @@
 - Référence (artistique, litteraire, ...)
 - Choc émotionnel
 - Analogie / comparaison
+- Immersion
