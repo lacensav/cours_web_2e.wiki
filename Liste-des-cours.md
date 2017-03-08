@@ -1,4 +1,5 @@
 > ## Les cours ayant lieu le vendredi, les exercices sont a remettre au plus tard le jeudi soir avant minuit.
+> ## Aucun des exercices ne peut être fait avec un logiciel autre qu'un éditeur de texte (sublimetext ou atom).
 
 ## Cours html 1
 
