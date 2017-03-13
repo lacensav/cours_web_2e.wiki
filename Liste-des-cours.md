@@ -57,9 +57,12 @@ Strucure demandée:
 
 ### Exercice:
 
-Créer un reportage photo sur google street view ou google map sur le theme de la frontière et de la traduction comme symptomes de nos modèles du monde personnels. 
+Créer un reportage photo sur google street view ou google map sur le theme de la frontière et de la traduction comme symptômes de nos modèles du monde/mentaux personnels. 
 
-Créer au min 2 pages html et 4 images dont au moins une glitchée. Créez un nouveau dossier sur votre site et ajouter un lien sur votre page d'accueil vers ce dossier. Mettez le ligne. Evidemment.
+Créer au min 2 pages html et 4 images dont au moins une glitchée. Une des pages doit comporter une liste avec ancres [http://jsbin.com/dofuyijezu/1/edit?html,output](http://jsbin.com/dofuyijezu/1/edit?html,output)
+
+Créez un nouveau dossier sur votre site et ajouter un lien sur votre page d'accueil vers ce dossier. 
+Mettez le ligne via ftp
 
 ## Cours css 1
 
