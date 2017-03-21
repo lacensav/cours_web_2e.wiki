@@ -1,7 +1,7 @@
 > ## Les cours ayant lieu le vendredi, les exercices sont a remettre au plus tard le jeudi soir avant minuit.
 > ## Aucun des exercices ne peut être fait avec un logiciel autre qu'un éditeur de texte (sublimetext ou atom).
 
-## Cours html 1
+## Exercice 1
 
 [Slides](https://docs.google.com/presentation/d/1Ss2l4AlbLP3pOHgJIkCUShRtTSmHQoZQBGmlu1jvaFY/edit?usp=sharing)
 
@@ -13,7 +13,7 @@ Créez un CV original avec les balises html que vous connaissez **(sans css)** e
 
 [Remettre son exercice](https://goo.gl/forms/xl4vmTG0w96paWqm1)
 
-## Cours html 2
+## Exercice 2
 
 [Slides](https://docs.google.com/presentation/d/1MrgUFbuhDSJvPqFEvbtFmWb6ELrYmDl5KRDlN-1Un8k/edit?usp=sharing)
 
@@ -28,7 +28,7 @@ Mettre le projet en ligne sur votre hébergeur ftp en utilisant filezilla.
 
 [Remettre son exercice](https://goo.gl/forms/JhwhyiYyvAEuzg9T2)
 
-## Cours html 3
+## Exercice 3
 
 [Slides](https://docs.google.com/presentation/d/1kcoojJtHYecbjGLjowV6HTHbZ4oSejydXnfrC0zYM90/edit?usp=sharing)
 
@@ -51,7 +51,7 @@ Strucure demandée:
        * index.html
        * ... autres fichiers si nécessaire
 
-## Cours html 4
+## Exercice 4
 
 [Slides](https://docs.google.com/presentation/d/1i2fhLUkv01M2BuLt1l2tW1W4TDFsAWUFwZEq91ji98I/edit?usp=sharing)
 
@@ -68,13 +68,13 @@ Mettez le ligne via ftp
 ***
 
 
-## Cours css 1
+## Exercice 5
 
 ### Exercice:
 
 Dupliquer le dossier de l'exercice 2. Y ajouter une feuille de style externe. Améliorer le design grace à au css.
 
-## Cours css 2
+## Exercice 6
 
 ### Exercice:
 
@@ -88,7 +88,7 @@ Vous devez m’envoyer l’URL de votre page, que vous aurez au préalable trans
 
 [Remettre son exercice](http://goo.gl/forms/p5NuMsr061)
 
-## Cours css 3
+## Exercice 7
 
 ### Liens
 
@@ -109,14 +109,14 @@ Vous devez m’envoyer l’URL de votre page, que vous aurez au préalable trans
 - Votre image de base
 - Toute autre chose que vous jugeriez utile
 
-## Cours css 4
+## Exercice 8
 
 Recréer l'exercice de la recette en utilisant la grille de Boostrap
 [getbootstrap.com](https://getbootstrap.com)
 
 Avoir une side bar avec les liens vers les différentes étapes de la recette et un block de contenu. Donc min 2 colonnes.
 
-## Cours Wordpress 1
+## Exercice 9
 
 Installer wordpress sur votre hébergeur (sur un hébergement different de vos exercices mais sur le mm compte email) en suivant les instructions ici https://slides.com/borisrorsvort/cours-10-wordpress/live
 
