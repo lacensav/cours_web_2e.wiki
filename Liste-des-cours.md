@@ -64,6 +64,10 @@ Créer au min 2 pages html et 4 images dont au moins une glitchée. Une des page
 Créez un nouveau dossier sur votre site et ajouter un lien sur votre page d'accueil vers ce dossier. 
 Mettez le ligne via ftp
 
+
+***
+
+
 ## Cours css 1
 
 ### Exercice:
