@@ -65,39 +65,19 @@ Créez un nouveau dossier sur votre site et ajouter un lien sur votre page d'acc
 Mettez le ligne via ftp
 
 
-***
-
-
 ## Exercice 5
 
-### Exercice:
+À l’aide d’HTML et CSS, réalisez un tableau de Josef Albers. Afficher aussi l'image originale sur la page.
 
-Dupliquer le dossier de l'exercice 2. Y ajouter une feuille de style externe. Améliorer le design grace à au css.
+[https://www.google.be/search?q=albers+painting+css&espv=2&biw=1309&bih=707&source=lnms&tbm=isch&sa=X&ei=P7r5VLnLIMjCOaqJgIgP&ved=0CAcQ_AUoAQ](https://www.google.be/search?q=albers+painting+css&espv=2&biw=1309&bih=707&source=lnms&tbm=isch&sa=X&ei=P7r5VLnLIMjCOaqJgIgP&ved=0CAcQ_AUoAQ)
 
-## Exercice 6
+Cette page doit contenir:
 
-### Exercice:
-
-À l’aide d’HTML et CSS, réalisez un tableau de Josef Albers, de votre choix (https://www.google.be/search?q=albers+painting+css&espv=2&biw=1309&bih=707&source=lnms&tbm=isch&sa=X&ei=P7r5VLnLIMjCOaqJgIgP&ved=0CAcQ_AUoAQ).
-
-Vous devez m’envoyer l’URL de votre page, que vous aurez au préalable transférée sur votre hébergeur. Cette page doit contenir:
-
-- Votre tableau de Albers (full HTML/CSS)
+- Votre tableau de Cardon (full HTML/CSS)
 - Votre image de base
 - Toute autre chose que vous jugeriez utile
 
-[Remettre son exercice](http://goo.gl/forms/p5NuMsr061)
-
-## Exercice 7
-
-### Liens
-
-- Les formes géométriques en css - https://css-tricks.com/examples/ShapesOfCSS/
-- Les google fonts - http://www.googwle.com/webfonts
-http://www.w3schools.com/cssref/css_websafe_fonts.asp
-- Les transformations css - http://tympanus.net/codrops/css_reference/transform/
-
-### Exercice:
+## Exercice 6
 
 À l’aide d’HTML et CSS, réalisez un tableau de Guy Cardon, de votre choix (https://www.google.be/search?q=Guy+Cardon&es_sm=119&source=lnms&tbm=isch&sa=X&ei=t4n8VIe6KIXaOLLmgJgL&ved=0CAcQ_AUoAQ&biw=1745&bih=655).
 
@@ -111,10 +91,11 @@ Vous devez m’envoyer l’URL de votre page, que vous aurez au préalable trans
 
 ## Exercice 8
 
-Recréer l'exercice de la recette en utilisant la grille de Boostrap
+Recréer l'exercice de la recette d'open Cola en utilisant la grille de Boostrap
 [getbootstrap.com](https://getbootstrap.com)
 
-Avoir une side bar avec les liens vers les différentes étapes de la recette et un block de contenu. Donc min 2 colonnes.
+* Avoir une side bar avec les liens vers les différentes étapes de la recette et un block de contenu. Donc min 2 colonnes.
+* Les galleries d'image doivent utiliser une sous-grille
 
 ## Exercice 9
 
