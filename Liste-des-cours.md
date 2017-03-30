@@ -89,15 +89,15 @@ Vous devez m’envoyer l’URL de votre page, que vous aurez au préalable trans
 - Votre image de base
 - Toute autre chose que vous jugeriez utile
 
-## Exercice 8
+## Exercice 7
 
-Recréer l'exercice de la recette d'open Cola en utilisant la grille de Boostrap
+Recréer l'exercice de la [recette d'open Cola](https://github.com/lacensav/cours_web_2e/archive/master.zip) en utilisant la grille de Boostrap
 [getbootstrap.com](https://getbootstrap.com)
 
 * Avoir une side bar avec les liens vers les différentes étapes de la recette et un block de contenu. Donc min 2 colonnes.
 * Les galleries d'image doivent utiliser une sous-grille
 
-## Exercice 9
+## Exercice 8
 
 Installer wordpress sur votre hébergeur (sur un hébergement different de vos exercices mais sur le mm compte email) en suivant les instructions ici https://slides.com/borisrorsvort/cours-10-wordpress/live
 
