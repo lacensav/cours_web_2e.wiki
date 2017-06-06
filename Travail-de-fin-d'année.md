@@ -18,7 +18,7 @@ Input/Output (Scanner > logiciel > imprimante)
 **NOTE:** Ce qui est remis devrait donc permettre une reproductibilité du processus. Soit via un "appareil", soit un logiciel (script), soit une documentation explicitant ce processus.
 
 ## Remise
-+ Le 13 juin, remises individuelles aux horaires qui vous seront communiqués sur cette même page.
++ Le 13 juin, remises individuelles suivant les horaires: https://docs.google.com/spreadsheets/d/1f-eqVDbt-lSXBxfal-q03FHYZfWYO3gjhDk2eilfBV0/edit?usp=sharing
 
 ## Liens
 + Liste des liens présentés par Serge lors de sa présentation au cours: http://www.digitalab.be/references-de-la-presentation-du-travail-x2y-art-traduction/
