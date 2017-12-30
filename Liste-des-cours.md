@@ -1,6 +1,3 @@
-> ## Les cours ayant lieu le vendredi, les exercices sont a remettre au plus tard le jeudi soir avant minuit.
-> ## Aucun des exercices ne peut être fait avec un logiciel autre qu'un éditeur de texte (sublimetext ou atom).
-
 ## Exercice 1
 
 [Slides](https://docs.google.com/presentation/d/1Ss2l4AlbLP3pOHgJIkCUShRtTSmHQoZQBGmlu1jvaFY/edit?usp=sharing)
